@@ -1,4 +1,4 @@
-* [Drupal VM](#govcms-drupal-vm): An isolated virtual machine, built with Vagrant and Ansible
+* [Drupal VM](#govcms8-ui-drupal-vm): An isolated virtual machine, built with Vagrant and Ansible
 
 ## govCMS8 UI Drupal VM
 
