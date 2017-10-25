@@ -16,4 +16,5 @@ If you're running [Homebrew](http://brew.sh/index.html) on Mac OSX, this is as s
 
 ### Boot the VM
 
-    vagrant up
+
+```cd``` into this project directory then run ```vagrant up```
