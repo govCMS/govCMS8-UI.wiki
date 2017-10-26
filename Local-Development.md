@@ -18,3 +18,7 @@ If you're running [Homebrew](http://brew.sh/index.html) on Mac OSX, this is as s
 
 
 ```cd``` into this project directory then run ```vagrant up```
+
+### Knowing issues
+
+ * [Virtualbox 5.2.0 and Vagrant 2.0.0](https://github.com/hashicorp/vagrant/issues/9090)
