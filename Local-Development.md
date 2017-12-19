@@ -3,6 +3,26 @@
 
 ## Build and compile assets
 
+    $ cd MYPROJECT
+    $ npm (or yarn) install
+
+
+    $ cd MYPROJECT
+    $ npm (or yarn) run prod (or dev)
+
+
+    $ cd MYPROJECT
+    $ npm (or yarn) run watch
+
+
+    $ cd MYPROJECT
+    $ npm (or yarn) run browser-sync
+
+
+    $ cd MYPROJECT
+    $ npm (or yarn) run test
+
+
 ## govCMS8 UI Drupal VM
 
 Visit [Drupal VM](http://www.drupalvm.com/) for more details.
