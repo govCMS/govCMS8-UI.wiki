@@ -3,21 +3,27 @@
 
 ## Build and compile assets
 
+Install the npm modules
+
     $ cd MYPROJECT
     $ npm (or yarn) install
 
+Compile the assets
 
     $ cd MYPROJECT
     $ npm (or yarn) run prod (or dev)
 
+Watch for changes and compile the assets
 
     $ cd MYPROJECT
     $ npm (or yarn) run watch
 
+Watch for changes and compile the assets with browserSync
 
     $ cd MYPROJECT
     $ npm (or yarn) run browser-sync
 
+Test
 
     $ cd MYPROJECT
     $ npm (or yarn) run test
