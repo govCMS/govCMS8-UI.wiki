@@ -1,6 +1,8 @@
 * Build and compile assets
 * [Drupal VM](#govcms8-ui-drupal-vm): An isolated virtual machine, built with [Vagrant](https://www.vagrantup.com/) and [Ansible](https://www.ansible.com/)
 
+## Build and compile assets
+
 ## govCMS8 UI Drupal VM
 
 Visit [Drupal VM](http://www.drupalvm.com/) for more details.
